@@ -1,3 +1,10 @@
+	<onCreateLoadedObject saveId="FabrikScript_KraftFutterHerstellung">
+		<Rohstoff Name="Stroh" Lvl="221010.046875"/>
+		<Rohstoff Name="Silage" Lvl="0"/>
+		<Rohstoff Name="Gras" Lvl="74999.9921875"/>
+		<Produkt Name="Mischfutter" Lvl="0" isAutomaticFilling="true"/>
+	</onCreateLoadedObject>
+
 	$mapconfig = array_merge ( $mapconfig, array (
 		'FabrikScript_KraftFutterHerstellung' => array (
 				'locationType' => 'FabrikScript',
