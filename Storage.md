@@ -17,6 +17,6 @@ The game stores the fill levels of the storage(s) in the vehicle.xml:
 		),
 	);
 * _locationType_ marks this location as storage.
-* _position_ holds the coordinates of this loaction in format X Y Z. The Y coordinate is not evaluated.
+* _position_ holds the [[coordinates|Coordinates]] of this loaction in format X Y Z. The Y coordinate is not evaluated.
 
 
