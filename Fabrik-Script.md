@@ -17,7 +17,7 @@ This factory produces pallets wich is not recognizable if the productname does n
 		<Produkt Name="mehlpalette" Lvl="1041.6666666667"/>
 	</onCreateLoadedObject>
 
-## mapconfig.php for factories producing pallets:
+## mapconfig.php for factories not producing pallets:
 
 	$mapconfig = array_merge ( $mapconfig, array (
 		'FabrikScript_KraftFutterHerstellung' => array (
