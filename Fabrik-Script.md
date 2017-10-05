@@ -73,6 +73,7 @@ This factory produces pallets wich is not recognizable if the productname does n
 	* _fillTypes_: Produced fill type at this trigger
 	* _showInStorage_: If a location is a storage set it to true to add the fill level to storage overview.
 
+
 	$mapconfig = array_merge ( $mapconfig, array (
 		'FabrikScript_RoggenMehlfabrik' => array (
 				'locationType' => 'FabrikScript',
