@@ -72,7 +72,7 @@ This factory produces pallets wich is not recognizable if the productname does n
 	* _factor_: Production factor per hour (ProdPerHour * factor). Can be found in [[map.i3d]].
 	* _fillTypes_: Produced fill type at this trigger
 	* _showInStorage_: If a location is a storage set it to true to add the fill level to storage overview.
-
+## mapconfig.php for factories producing pallets:
 
 	$mapconfig = array_merge ( $mapconfig, array (
 		'FabrikScript_RoggenMehlfabrik' => array (
