@@ -61,13 +61,13 @@ This factory produces pallets wich is not recognizable if the productname does n
 * _position_: Holds the [[coordinates|Coordinates]] of this loaction in format X Y Z. The Y coordinate is not evaluated.
 * _showInProduction_: A factory can also be a storage. Set this to false to hide "factory-script-storages" in production overview.
 * _input_
-	* The array key must be named same like the _Rohstoff Name_ in _vehicle.xml_.
+	* The array key of each trigger must be named same like the _Rohstoff Name_ in _vehicle.xml_.
 	* _capacity_: Is the storage capacity of the trigger
 	* _factor_: Consumption factor per hour (ProdPerHour * factor). Can be found in [[map.i3d]].
 	* _fillTypes_: Accepted fill types at this trigger
 	* _showInStorage_: If a location is a storage set it to true to add the fill level to storage overview.
 * _output_
-	* The array key must be named same like the _Produkt Name_ in _vehicle.xml_.
+	* The array key of each trigger must be named same like the _Produkt Name_ in _vehicle.xml_.
 	* _capacity_: Is the storage capacity of the trigger
 	* _factor_: Production factor per hour (ProdPerHour * factor). Can be found in [[map.i3d]].
 	* _fillTypes_: Produced fill type at this trigger
