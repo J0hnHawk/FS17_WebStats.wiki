@@ -5,6 +5,7 @@ FS17 WebStats is currently delivered with config files for the maps "Goldcrest V
 * Installation
 * Usage
 * [[Additional maps]]
+* [[Additional Languages]]
 
 
 
