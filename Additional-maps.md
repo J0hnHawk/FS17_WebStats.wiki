@@ -5,4 +5,4 @@ The map folder must contain these files:
 * [[mapconfig.php]]
 * [[pda_map_H.jpg]]
 
-and a folder 'translation' which must contain at least the file '[[de.php]]'.
+and a folder '[[translation]]' which must contain at least the file '[[de.php]]'.
