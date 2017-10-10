@@ -1,1 +1,1 @@
-The overview map of the map is expected from the game in DDS or PNG format. For WebStats it must be converted to JPG format. The free program [paint. net](https://www.getpaint.net/index.html) is a good way to do this.
+The overview map of the map is expected from the game in DDS or PNG format. For WebStats it must be converted to JPG format. The free program [paint.net](https://www.getpaint.net/index.html) is a good way to do this.
