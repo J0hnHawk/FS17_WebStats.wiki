@@ -1,12 +1,14 @@
 Coordinates in WebStats config files are stored in [Cartesian coordinate system](https://en.wikipedia.org/wiki/Cartesian_coordinate_system)
 
+	                 Z-Scale
+
 	                 + -3
 	                 |
 	                 + -2
 	                 |
 	                 + -1
 	                 |
-	--+----+----+----+----+----+----+--
+	--+----+----+----+----+----+----+-- X-Scale
 	 -3   -2   -1    |    1    2    3
 	                 + 1
 	                 |
